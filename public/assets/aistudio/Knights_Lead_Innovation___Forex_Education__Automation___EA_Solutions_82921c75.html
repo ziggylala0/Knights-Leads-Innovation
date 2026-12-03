@@ -1,0 +1,1371 @@
+<!DOCTYPE html>
+<!-- saved from url=(0057)https://knights-lead-innovation.blissshanie.chatgpt.site/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Knights Lead Innovation | Forex Education, Automation &amp; EA Solutions</title>
+  <meta name="description" content="Knights Lead Innovation helps forex traders learn the market, use trading technology, access automation, customize Expert Advisors, and approach trading with structure and risk awareness.">
+  <meta name="theme-color" content="#050B14">
+  <meta property="og:title" content="Knights Lead Innovation">
+  <meta property="og:description" content="Forex education, automated trading, Expert Advisor solutions, copy trading guidance, signals, and broker onboarding support.">
+  <meta property="og:type" content="website">
+  <style>
+    :root {
+      --navy: #050b14;
+      --navy-2: #091a2e;
+      --navy-3: #0f2742;
+      --gold: #d8a63c;
+      --gold-soft: #f2ce73;
+      --green: #32b760;
+      --green-soft: #69d487;
+      --white: #f8fafc;
+      --soft: #d7dee8;
+      --muted: #9eabbc;
+      --line: rgba(216, 166, 60, 0.22);
+      --card: rgba(9, 26, 46, 0.82);
+      --danger: #e9b95b;
+      --shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+      --radius-lg: 28px;
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --max: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Inter", "Poppins", "Segoe UI", Arial, sans-serif;
+      color: var(--white);
+      background: var(--navy);
+      line-height: 1.6;
+    }
+
+    body.menu-open {
+      overflow: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    p, h1, h2, h3 {
+      margin-top: 0;
+    }
+
+    .site-shell {
+      overflow: hidden;
+      background:
+        radial-gradient(circle at top left, rgba(50, 183, 96, 0.18), transparent 30rem),
+        radial-gradient(circle at 80% 8%, rgba(216, 166, 60, 0.16), transparent 28rem),
+        linear-gradient(180deg, #050b14 0%, #071320 48%, #050b14 100%);
+    }
+
+    .container {
+      width: min(100% - 32px, var(--max));
+      margin-inline: auto;
+    }
+
+    .top-risk {
+      padding: 9px 16px;
+      background: #02060b;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(5, 11, 20, 0.88);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(18px);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 82px;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      min-width: max-content;
+    }
+
+    .brand img {
+      width: 54px;
+      height: 54px;
+      object-fit: contain;
+    }
+
+    .brand-text {
+      display: grid;
+      gap: 0;
+      line-height: 1.1;
+    }
+
+    .brand-text strong {
+      font-family: "Montserrat", "Segoe UI", sans-serif;
+      font-size: 16px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .brand-text span {
+      color: var(--gold-soft);
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      color: var(--soft);
+      font-size: 14px;
+    }
+
+    .nav-links a {
+      transition: color 180ms ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-soft);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      color: var(--white);
+      background: rgba(255, 255, 255, 0.05);
+      cursor: pointer;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 14px 22px;
+      border-radius: 999px;
+      font-weight: 800;
+      border: 1px solid transparent;
+      transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--green), var(--green-soft));
+      color: #04100a;
+      box-shadow: 0 18px 35px rgba(50, 183, 96, 0.2);
+    }
+
+    .btn-secondary {
+      color: var(--gold-soft);
+      border-color: rgba(216, 166, 60, 0.55);
+      background: rgba(216, 166, 60, 0.08);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+      color: var(--green-soft);
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 34px;
+      height: 2px;
+      background: var(--gold);
+    }
+
+    .hero {
+      padding: 96px 0 70px;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(340px, 0.95fr);
+      gap: 58px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      max-width: 760px;
+      margin-bottom: 24px;
+      font-family: "Montserrat", "Segoe UI", sans-serif;
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 0.98;
+      letter-spacing: -0.05em;
+    }
+
+    .hero h1 span {
+      color: var(--gold-soft);
+    }
+
+    .hero-lead {
+      max-width: 700px;
+      color: var(--soft);
+      font-size: clamp(18px, 2.2vw, 22px);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin: 34px 0 28px;
+    }
+
+    .hero-points {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      max-width: 780px;
+    }
+
+    .mini-proof {
+      padding: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-sm);
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.04);
+      font-size: 14px;
+    }
+
+    .mini-proof strong {
+      display: block;
+      color: var(--white);
+      font-size: 15px;
+    }
+
+    .hero-card {
+      position: relative;
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      background: linear-gradient(160deg, rgba(9, 26, 46, 0.95), rgba(5, 11, 20, 0.9));
+      box-shadow: var(--shadow);
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      inset: 18px;
+      border: 1px solid rgba(216, 166, 60, 0.14);
+      border-radius: 22px;
+      pointer-events: none;
+    }
+
+    .chart-card {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      gap: 20px;
+    }
+
+    .chart-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .chart-top img {
+      width: 92px;
+      height: 92px;
+      object-fit: contain;
+    }
+
+    .chart-top h2 {
+      margin: 0;
+      font-size: 28px;
+      line-height: 1.15;
+    }
+
+    .signal-line {
+      height: 150px;
+      padding: 22px 20px;
+      border-radius: 20px;
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02)),
+        repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.07) 0 1px, transparent 1px 58px),
+        repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.06) 0 1px, transparent 1px 38px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .bars {
+      display: flex;
+      align-items: end;
+      gap: 18px;
+      height: 100%;
+    }
+
+    .bar {
+      width: 32px;
+      min-height: 30px;
+      border-radius: 10px 10px 4px 4px;
+      background: linear-gradient(180deg, var(--green-soft), var(--green));
+      box-shadow: 0 0 25px rgba(50, 183, 96, 0.2);
+    }
+
+    .bar:nth-child(2) { height: 70%; }
+    .bar:nth-child(3) { height: 48%; background: linear-gradient(180deg, var(--gold-soft), var(--gold)); }
+    .bar:nth-child(4) { height: 88%; }
+    .bar:nth-child(5) { height: 62%; }
+    .bar:nth-child(6) { height: 100%; background: linear-gradient(180deg, var(--gold-soft), var(--gold)); }
+
+    .status-list {
+      display: grid;
+      gap: 12px;
+      margin-top: 4px;
+    }
+
+    .status-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 14px 16px;
+      border-radius: 15px;
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--soft);
+    }
+
+    .status-item span:last-child {
+      color: var(--green-soft);
+      font-weight: 800;
+    }
+
+    section {
+      padding: 78px 0;
+    }
+
+    .section-head {
+      max-width: 760px;
+      margin-bottom: 34px;
+    }
+
+    .section-head.center {
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .section-head.center .eyebrow {
+      justify-content: center;
+    }
+
+    .section-head h2 {
+      margin-bottom: 14px;
+      font-family: "Montserrat", "Segoe UI", sans-serif;
+      font-size: clamp(32px, 4vw, 48px);
+      line-height: 1.06;
+      letter-spacing: -0.035em;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .trust-strip {
+      padding: 22px 0;
+      border-block: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .trust-item {
+      padding: 16px;
+      border-radius: 16px;
+      background: rgba(9, 26, 46, 0.82);
+      color: var(--soft);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 15px;
+    }
+
+    .trust-item strong {
+      display: block;
+      color: var(--gold-soft);
+      margin-bottom: 4px;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .service-card, .benefit-card, .offer-card, .testimonial-card, .contact-card {
+      padding: 24px;
+      border-radius: var(--radius-md);
+      background: var(--card);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.22);
+    }
+
+    .service-icon {
+      display: inline-grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      margin-bottom: 18px;
+      border-radius: 14px;
+      color: #04100a;
+      background: var(--gold);
+      font-weight: 900;
+    }
+
+    .service-card h3, .benefit-card h3, .offer-card h3, .testimonial-card h3, .contact-card h3 {
+      margin-bottom: 8px;
+      font-size: 22px;
+    }
+
+    .service-card p, .benefit-card p, .offer-card p, .testimonial-card p, .contact-card p {
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    .service-card a {
+      display: inline-flex;
+      margin-top: 18px;
+      color: var(--green-soft);
+      font-weight: 800;
+      font-size: 14px;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .benefits-list {
+      display: grid;
+      gap: 16px;
+    }
+
+    .benefit-row {
+      display: grid;
+      grid-template-columns: 52px 1fr;
+      gap: 16px;
+      align-items: start;
+      padding: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.035);
+    }
+
+    .benefit-row span {
+      display: grid;
+      place-items: center;
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      color: #04100a;
+      background: var(--green);
+      font-weight: 900;
+    }
+
+    .benefit-row h3 {
+      margin-bottom: 4px;
+      font-size: 21px;
+    }
+
+    .benefit-row p {
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    .pathway {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+      counter-reset: steps;
+    }
+
+    .step {
+      position: relative;
+      padding: 24px 18px;
+      border-radius: var(--radius-md);
+      background: rgba(9, 26, 46, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .step::before {
+      counter-increment: steps;
+      content: counter(steps);
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      margin-bottom: 20px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: var(--navy);
+      font-weight: 900;
+    }
+
+    .step h3 {
+      margin-bottom: 8px;
+      font-size: 19px;
+    }
+
+    .step p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .offers {
+      background: linear-gradient(180deg, rgba(216, 166, 60, 0.07), rgba(50, 183, 96, 0.04));
+      border-block: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .offer-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+    }
+
+    .offer-card {
+      padding: 22px 18px;
+    }
+
+    .offer-card.featured {
+      border-color: rgba(50, 183, 96, 0.55);
+      transform: translateY(-8px);
+    }
+
+    .offer-card h3 {
+      color: var(--gold-soft);
+      font-size: 20px;
+    }
+
+    .price {
+      margin: 12px 0;
+      font-size: 30px;
+      font-weight: 900;
+    }
+
+    .price small {
+      display: block;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .note {
+      margin-top: 20px;
+      padding: 16px;
+      border-radius: 16px;
+      color: var(--soft);
+      background: rgba(233, 185, 91, 0.09);
+      border: 1px solid rgba(233, 185, 91, 0.28);
+      font-size: 14px;
+    }
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .testimonial-card p {
+      color: var(--soft);
+      font-style: italic;
+    }
+
+    .testimonial-card h3 {
+      color: var(--gold-soft);
+      font-size: 18px;
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 12px;
+      max-width: 900px;
+      margin-inline: auto;
+    }
+
+    details {
+      border-radius: 16px;
+      background: rgba(9, 26, 46, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+    }
+
+    summary {
+      cursor: pointer;
+      padding: 20px 22px;
+      font-weight: 800;
+      color: var(--white);
+    }
+
+    details p {
+      padding: 0 22px 20px;
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .contact-wrap {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .contact-card strong {
+      color: var(--gold-soft);
+    }
+
+    form {
+      display: grid;
+      gap: 14px;
+      padding: 24px;
+      border-radius: var(--radius-md);
+      background: rgba(9, 26, 46, 0.86);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    label {
+      display: grid;
+      gap: 7px;
+      color: var(--soft);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 14px;
+      padding: 14px 15px;
+      color: var(--white);
+      background: rgba(255, 255, 255, 0.055);
+      font: inherit;
+      outline: none;
+    }
+
+    select option {
+      color: #111827;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 4px rgba(216, 166, 60, 0.12);
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .cta-band {
+      padding: 46px;
+      border-radius: var(--radius-lg);
+      background:
+        linear-gradient(135deg, rgba(216, 166, 60, 0.16), rgba(50, 183, 96, 0.13)),
+        rgba(9, 26, 46, 0.9);
+      border: 1px solid var(--line);
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .cta-band h2 {
+      font-family: "Montserrat", "Segoe UI", sans-serif;
+      font-size: clamp(30px, 4vw, 50px);
+      line-height: 1.05;
+      margin-bottom: 14px;
+    }
+
+    .cta-band p {
+      max-width: 760px;
+      margin: 0 auto 24px;
+      color: var(--soft);
+      font-size: 18px;
+    }
+
+    .footer {
+      padding: 48px 0 28px;
+      background: #02060b;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr 1fr;
+      gap: 30px;
+    }
+
+    .footer p, .footer a {
+      color: var(--muted);
+    }
+
+    .footer h3 {
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+
+    .footer-links {
+      display: grid;
+      gap: 8px;
+    }
+
+    .disclaimer {
+      margin-top: 30px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .sticky-mobile-cta {
+      display: none;
+      position: fixed;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      z-index: 50;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    @media (max-width: 1000px) {
+      .nav-links, .nav-actions .btn-secondary {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-grid;
+        place-items: center;
+      }
+
+      .mobile-menu {
+        display: none;
+        position: fixed;
+        inset: 111px 16px auto;
+        padding: 18px;
+        border-radius: 20px;
+        background: #071320;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: var(--shadow);
+      }
+
+      .mobile-menu a {
+        display: block;
+        padding: 14px 10px;
+        color: var(--soft);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      }
+
+      .menu-open .mobile-menu {
+        display: block;
+      }
+
+      .hero-grid, .split, .contact-wrap, .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 64px;
+      }
+
+      .trust-grid, .cards-grid, .testimonial-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .pathway, .offer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .offer-card.featured {
+        transform: none;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .container {
+        width: min(100% - 24px, var(--max));
+      }
+
+      .brand-text strong {
+        font-size: 13px;
+      }
+
+      .brand-text span {
+        font-size: 10px;
+      }
+
+      .nav-actions .btn-primary {
+        display: none;
+      }
+
+      .hero {
+        padding: 50px 0 44px;
+      }
+
+      .hero-actions, .cta-actions {
+        display: grid;
+      }
+
+      .hero-points, .trust-grid, .cards-grid, .testimonial-grid, .pathway, .offer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 56px 0;
+      }
+
+      .hero-card, .cta-band {
+        padding: 22px;
+      }
+
+      .chart-top {
+        align-items: flex-start;
+      }
+
+      .chart-top img {
+        width: 76px;
+        height: 76px;
+      }
+
+      .footer {
+        padding-bottom: 86px;
+      }
+
+      .sticky-mobile-cta {
+        display: inline-flex;
+      }
+    }
+  </style>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Knights Lead Innovation",
+      "description": "Forex education, automated trading support, Expert Advisor sales and customization, copy trading guidance, trading signals, risk management education, and broker onboarding guidance.",
+      "url": "https://www.knightsleadinnovation.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+2348034240221",
+        "contactType": "customer support"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="site-shell">
+    <div class="top-risk">
+      Forex trading, copy trading, automated trading, signals, and Expert Advisors involve risk. Education and tools do not guarantee profit.
+    </div>
+
+    <header class="site-header" id="top">
+      <div class="container nav">
+        <a class="brand" href="https://knights-lead-innovation.blissshanie.chatgpt.site/#top" aria-label="Knights Lead Innovation homepage">
+          <img src="./Knights Lead Innovation _ Forex Education, Automation &amp; EA Solutions_files/knights-lead-innovation-logo.png" alt="Knights Lead Innovation logo">
+          <span class="brand-text">
+            <strong>Knights Lead</strong>
+            <span>Innovation</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#services">Services</a>
+          <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#benefits">Benefits</a>
+          <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#offers">Offers</a>
+          <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#process">How It Works</a>
+          <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#faq">FAQ</a>
+          <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a class="btn btn-secondary" href="https://knights-lead-innovation.blissshanie.chatgpt.site/#services">View Services</a>
+          <a class="btn btn-primary" href="https://wa.me/2348034240221?text=Hello%20Knights%20Lead%20Innovation%2C%20I%20want%20to%20learn%20more%20about%20your%20trading%20services.">Speak With Our Team</a>
+          <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">â˜°</button>
+        </div>
+      </div>
+
+      <nav class="mobile-menu" aria-label="Mobile navigation">
+        <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#services">Services</a>
+        <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#benefits">Benefits</a>
+        <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#offers">Offers</a>
+        <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#process">How It Works</a>
+        <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#faq">FAQ</a>
+        <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <div class="eyebrow">Forex Education â€¢ Automation â€¢ EA Solutions</div>
+            <h1>Trade with knowledge. <span>Grow with smarter technology.</span></h1>
+            <p class="hero-lead">
+              Knights Lead Innovation helps forex traders learn the market, use powerful trading tools, access automation, customize Expert Advisors, and make more informed decisions with structure and risk awareness.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://wa.me/2348034240221?text=Hello%20Knights%20Lead%20Innovation%2C%20I%20want%20help%20choosing%20the%20right%20trading%20service.">Speak With Our Team</a>
+              <a class="btn btn-secondary" href="https://knights-lead-innovation.blissshanie.chatgpt.site/#services">Explore Services</a>
+            </div>
+            <div class="hero-points" aria-label="Trust highlights">
+              <div class="mini-proof"><strong>Beginner-friendly</strong> Learn forex step by step.</div>
+              <div class="mini-proof"><strong>Technology-driven</strong> Automation, EAs, and signals.</div>
+              <div class="mini-proof"><strong>Risk-aware</strong> Clear guidance without hype.</div>
+            </div>
+          </div>
+
+          <aside class="hero-card" aria-label="Trading solutions preview">
+            <div class="chart-card">
+              <div class="chart-top">
+                <div>
+                  <h2>Structured tools for serious traders</h2>
+                  <p style="color: var(--muted); margin: 8px 0 0;">Education first. Technology second. Risk always respected.</p>
+                </div>
+                <img src="./Knights Lead Innovation _ Forex Education, Automation &amp; EA Solutions_files/knights-lead-innovation-logo.png" alt="">
+              </div>
+
+              <div class="signal-line" aria-hidden="true">
+                <div class="bars">
+                  <div class="bar" style="height: 44%;"></div>
+                  <div class="bar"></div>
+                  <div class="bar"></div>
+                  <div class="bar"></div>
+                  <div class="bar"></div>
+                  <div class="bar"></div>
+                </div>
+              </div>
+
+              <div class="status-list">
+                <div class="status-item"><span>Forex education</span><span>Ready</span></div>
+                <div class="status-item"><span>EA customization</span><span>Available</span></div>
+                <div class="status-item"><span>Broker guidance</span><span>Step-by-step</span></div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <div class="trust-strip">
+        <div class="container trust-grid">
+          <div class="trust-item"><strong>Simple education</strong> Built for beginners and growing traders.</div>
+          <div class="trust-item"><strong>Modern tools</strong> Signals, automation, copy trading, and EAs.</div>
+          <div class="trust-item"><strong>Guided setup</strong> Broker onboarding and strategy connection support.</div>
+          <div class="trust-item"><strong>Responsible trading</strong> Strong focus on risk management.</div>
+        </div>
+      </div>
+
+      <section id="services">
+        <div class="container">
+          <div class="section-head center">
+            <div class="eyebrow">Services</div>
+            <h2>Choose the support that fits your trading level.</h2>
+            <p>Whether you are new to forex or ready to use automation, the website guides you to a clear starting point.</p>
+          </div>
+
+          <div class="cards-grid">
+            <article class="service-card">
+              <span class="service-icon">01</span>
+              <h3>Forex Basic Education</h3>
+              <p>Learn currency pairs, charts, pips, spreads, lot sizes, leverage, broker basics, and risk fundamentals in simple language.</p>
+              <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#contact">Start Forex Basics â†’</a>
+            </article>
+            <article class="service-card">
+              <span class="service-icon">02</span>
+              <h3>Advanced Forex Training</h3>
+              <p>Improve your market structure, technical analysis, trade planning, journaling, psychology, and risk control.</p>
+              <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#contact">Join Advanced Training â†’</a>
+            </article>
+            <article class="service-card">
+              <span class="service-icon">03</span>
+              <h3>Automated Trading</h3>
+              <p>Use trading technology to support consistency, reduce emotional decisions, and follow predefined rules with monitoring.</p>
+              <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#contact">Explore Automation â†’</a>
+            </article>
+            <article class="service-card">
+              <span class="service-icon">04</span>
+              <h3>EA Sales</h3>
+              <p>Access Expert Advisors, also called EAs, designed to support automated trading on compatible platforms.</p>
+              <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#contact">View EA Solutions â†’</a>
+            </article>
+            <article class="service-card">
+              <span class="service-icon">05</span>
+              <h3>EA Customization</h3>
+              <p>Customize risk settings, lot sizing, entry rules, exits, trading sessions, and account-protection settings.</p>
+              <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#contact">Request EA Customization â†’</a>
+            </article>
+            <article class="service-card">
+              <span class="service-icon">06</span>
+              <h3>Copy Trading &amp; Signals</h3>
+              <p>Receive trading guidance or connect your broker account to a strategy provider while understanding the risks involved.</p>
+              <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#contact">Explore Copy Trading â†’</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="benefits">
+        <div class="container split">
+          <div class="section-head">
+            <div class="eyebrow">Why it works</div>
+            <h2>A more structured way to approach forex trading.</h2>
+            <p>Many traders struggle because they trade without a plan, use tools they do not understand, or ignore risk. Knights Lead Innovation keeps the journey clear and practical.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://knights-lead-innovation.blissshanie.chatgpt.site/#contact">Find My Starting Point</a>
+              <a class="btn btn-secondary" href="https://knights-lead-innovation.blissshanie.chatgpt.site/#process">See How It Works</a>
+            </div>
+          </div>
+
+          <div class="benefits-list">
+            <div class="benefit-row">
+              <span>A</span>
+              <div>
+                <h3>Learn before you trade</h3>
+                <p>Understand the market, common terms, risk, and trading behavior before making bigger decisions.</p>
+              </div>
+            </div>
+            <div class="benefit-row">
+              <span>B</span>
+              <div>
+                <h3>Use technology with confidence</h3>
+                <p>Automation, EAs, and signals become easier to use when you understand the setup and settings.</p>
+              </div>
+            </div>
+            <div class="benefit-row">
+              <span>C</span>
+              <div>
+                <h3>Grow with better support</h3>
+                <p>Get guidance, ask questions, and join a community focused on informed and responsible trading.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="process">
+        <div class="container">
+          <div class="section-head center">
+            <div class="eyebrow">How it works</div>
+            <h2>Start in simple steps.</h2>
+            <p>The process is designed to remove confusion and guide visitors from first contact to the right service.</p>
+          </div>
+          <div class="pathway">
+            <div class="step">
+              <h3>Contact us</h3>
+              <p>Tell us your experience level, goal, and service interest.</p>
+            </div>
+            <div class="step">
+              <h3>Choose a service</h3>
+              <p>Pick education, signals, automation, EA support, copy trading, or onboarding.</p>
+            </div>
+            <div class="step">
+              <h3>Complete setup</h3>
+              <p>Receive broker registration, verification, funding, or platform guidance if needed.</p>
+            </div>
+            <div class="step">
+              <h3>Activate support</h3>
+              <p>Begin training, connect a strategy, install an EA, or request customization.</p>
+            </div>
+            <div class="step">
+              <h3>Monitor &amp; learn</h3>
+              <p>Review your account, manage risk, and keep improving your understanding.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="offers" id="offers">
+        <div class="container">
+          <div class="section-head center">
+            <div class="eyebrow">Copy-trading offers</div>
+            <h2>Simple offer levels for different starting points.</h2>
+            <p>These offers are for clients interested in copy trading or automated strategy-following services. Speak with the team before choosing.</p>
+          </div>
+
+          <div class="offer-grid">
+            <article class="offer-card">
+              <h3>Student</h3>
+              <div class="price">$100 <small>minimum deposit</small></div>
+              <p>For beginners who want to start small and understand the process.</p>
+            </article>
+            <article class="offer-card">
+              <h3>General</h3>
+              <div class="price">$300 <small>minimum deposit</small></div>
+              <p>For new clients with moderate capital and a wider starting point.</p>
+            </article>
+            <article class="offer-card featured">
+              <h3>Silver</h3>
+              <div class="price">$1,000 <small>minimum deposit</small></div>
+              <p>For more serious starters who want a stronger account level.</p>
+            </article>
+            <article class="offer-card">
+              <h3>Gold</h3>
+              <div class="price">$5,000 <small>minimum deposit</small></div>
+              <p>For larger account clients who want a more advanced arrangement.</p>
+            </article>
+            <article class="offer-card">
+              <h3>Platinum</h3>
+              <div class="price">$20,000 <small>minimum deposit</small></div>
+              <p>For premium clients who need a high-capital support structure.</p>
+            </article>
+          </div>
+
+          <div class="note">
+            Before publishing live offer terms, confirm the exact performance-sharing split, who receives each percentage, payment schedule, broker rules, and any legal disclaimer required for your region.
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials">
+        <div class="container">
+          <div class="section-head center">
+            <div class="eyebrow">Client confidence</div>
+            <h2>Use real testimonials that build trust without overpromising.</h2>
+            <p>Replace these sample testimonials with real client-approved feedback before publishing.</p>
+          </div>
+          <div class="testimonial-grid">
+            <article class="testimonial-card">
+              <p>â€œThe training helped me understand forex basics clearly before using any trading tool.â€</p>
+              <h3>Beginner trader</h3>
+            </article>
+            <article class="testimonial-card">
+              <p>â€œI liked that risk management was explained clearly without unrealistic promises.â€</p>
+              <h3>Developing trader</h3>
+            </article>
+            <article class="testimonial-card">
+              <p>â€œThe onboarding support made it easier to understand how to set up my account.â€</p>
+              <h3>Copy-trading client</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="container">
+          <div class="section-head center">
+            <div class="eyebrow">FAQ</div>
+            <h2>Common questions before you start.</h2>
+            <p>Clear answers help visitors feel informed and ready to take the next step.</p>
+          </div>
+
+          <div class="faq-list">
+            <details>
+              <summary>Is this suitable for beginners?</summary>
+              <p>Yes. Beginners can start with forex basic education before moving into signals, automation, copy trading, or EA tools.</p>
+            </details>
+            <details>
+              <summary>Do you guarantee profit?</summary>
+              <p>No. Trading involves risk, and profit is not guaranteed. Knights Lead Innovation provides education, tools, guidance, and support.</p>
+            </details>
+            <details>
+              <summary>What is an EA?</summary>
+              <p>EA means Expert Advisor. It is a trading robot or automated tool used on compatible trading platforms.</p>
+            </details>
+            <details>
+              <summary>Can you customize an EA for my strategy?</summary>
+              <p>Yes. EA customization may include risk settings, lot sizing, entry rules, exit rules, trading sessions, and account protection settings.</p>
+            </details>
+            <details>
+              <summary>Do you help with broker setup?</summary>
+              <p>Yes. The team can guide you through broker account setup, verification, funding steps, platform navigation, and strategy provider connection where needed.</p>
+            </details>
+            <details>
+              <summary>What is copy trading?</summary>
+              <p>Copy trading allows your broker account to copy trades from a selected strategy provider. It can still produce losses, so risk management matters.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="container contact-wrap">
+          <div class="contact-card">
+            <div class="eyebrow">Contact</div>
+            <h2>Ready to start with the right guidance?</h2>
+            <p>Tell us what you need help with and we will guide you to the best starting point.</p>
+            <p><strong>WhatsApp:</strong> +234 803 424 0221</p>
+            <p><strong>Instagram:</strong> @Forexladyboss</p>
+            <p><strong>Website:</strong> www.knightsleadinnovation.com</p>
+            <div class="note">
+              Keep your broker login details secure. Do not share sensitive passwords unless you fully understand why it is required and the risk involved.
+            </div>
+          </div>
+
+          <form id="leadForm">
+            <label>
+              Full name
+              <input name="name" type="text" placeholder="Your full name" required="">
+            </label>
+            <label>
+              Phone / WhatsApp number
+              <input name="phone" type="tel" placeholder="+234..." required="">
+            </label>
+            <label>
+              Service interest
+              <select name="service" required="">
+                <option value="">Select a service</option>
+                <option>Forex Basic Education</option>
+                <option>Advanced Forex Training</option>
+                <option>Automated Trading</option>
+                <option>EA Sales</option>
+                <option>EA Customization</option>
+                <option>Copy Trading</option>
+                <option>Trading Signals</option>
+                <option>Broker Onboarding</option>
+                <option>Not sure yet</option>
+              </select>
+            </label>
+            <label>
+              Trading experience
+              <select name="experience" required="">
+                <option value="">Select your level</option>
+                <option>Beginner</option>
+                <option>Some experience</option>
+                <option>Experienced trader</option>
+                <option>Investor / copy-trading client</option>
+              </select>
+            </label>
+            <label>
+              Message
+              <textarea name="message" placeholder="Tell us what you want to achieve"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Send Message on WhatsApp</button>
+          </form>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <div class="cta-band">
+            <h2>Trade with more clarity, structure, and support.</h2>
+            <p>Whether you want to learn forex, use automation, customize an EA, or explore copy trading, Knights Lead Innovation can help you choose the right next step.</p>
+            <div class="hero-actions cta-actions" style="justify-content: center;">
+              <a class="btn btn-primary" href="https://wa.me/2348034240221?text=Hello%20Knights%20Lead%20Innovation%2C%20I%20am%20ready%20to%20start.">Speak With Our Team</a>
+              <a class="btn btn-secondary" href="https://knights-lead-innovation.blissshanie.chatgpt.site/#services">View Services</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="https://knights-lead-innovation.blissshanie.chatgpt.site/#top">
+              <img src="./Knights Lead Innovation _ Forex Education, Automation &amp; EA Solutions_files/knights-lead-innovation-logo.png" alt="Knights Lead Innovation logo">
+              <span class="brand-text">
+                <strong>Knights Lead</strong>
+                <span>Innovation</span>
+              </span>
+            </a>
+            <p style="margin-top: 18px;">Forex education, trading tools, automation, EA solutions, copy trading guidance, and broker onboarding support with a strong focus on risk awareness.</p>
+          </div>
+          <div>
+            <h3>Explore</h3>
+            <div class="footer-links">
+              <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#services">Services</a>
+              <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#benefits">Benefits</a>
+              <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#offers">Offers</a>
+              <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#process">How It Works</a>
+              <a href="https://knights-lead-innovation.blissshanie.chatgpt.site/#faq">FAQ</a>
+            </div>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <p>WhatsApp: +234 803 424 0221</p>
+            <p>Instagram: @Forexladyboss</p>
+            <p>Website: www.knightsleadinnovation.com</p>
+          </div>
+        </div>
+        <p class="disclaimer">
+          Risk disclaimer: Forex trading, copy trading, automated trading, Expert Advisors, and trading signals involve risk and may not be suitable for everyone. Past performance does not guarantee future results. Clients may lose part or all of their trading capital. Knights Lead Innovation provides education, tools, and support, but does not guarantee profit. Only trade with funds you can afford to risk.
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <a class="btn btn-primary sticky-mobile-cta" href="https://wa.me/2348034240221?text=Hello%20Knights%20Lead%20Innovation%2C%20I%20want%20to%20speak%20with%20your%20team.">Speak With Our Team</a>
+
+  <script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mobileLinks = document.querySelectorAll(".mobile-menu a");
+
+    menuToggle?.addEventListener("click", () => {
+      const isOpen = document.body.classList.toggle("menu-open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.textContent = isOpen ? "Ã—" : "â˜°";
+    });
+
+    mobileLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        document.body.classList.remove("menu-open");
+        menuToggle?.setAttribute("aria-expanded", "false");
+        if (menuToggle) menuToggle.textContent = "â˜°";
+      });
+    });
+
+    document.querySelector("#leadForm")?.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const data = new FormData(event.currentTarget);
+      const message = [
+        "Hello Knights Lead Innovation, I want to make an inquiry.",
+        "",
+        "Name: " + (data.get("name") || ""),
+        "Phone: " + (data.get("phone") || ""),
+        "Service: " + (data.get("service") || ""),
+        "Experience: " + (data.get("experience") || ""),
+        "Message: " + (data.get("message") || "")
+      ].join("\\n");
+      window.open("https://wa.me/2348034240221?text=" + encodeURIComponent(message), "_blank");
+    });
+  </script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a619b3ee8d87cd06',t:'MTc5NTg3MjM3MA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a619b3ee8d87cd06',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; visibility: hidden;" src="./Knights Lead Innovation _ Forex Education, Automation &amp; EA Solutions_files/saved_resource.html"></iframe>
+
+</body></html>

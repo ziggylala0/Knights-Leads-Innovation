@@ -1,0 +1,6 @@
+{
+  "name": "Knights Lead Innovation",
+  "description": "Forex education, automated trading, Expert Advisor solutions, copy-trading guidance, trading signals, and broker onboarding support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
